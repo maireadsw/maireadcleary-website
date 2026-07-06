@@ -1,0 +1,21 @@
+# Old WordPress URLs → new site URLs
+# Pages that kept the same URL need no redirect
+# Pages that changed slug get a 301
+
+/somatic-therapist-coach          /about.html                   301
+/therapy-coaching                 /the-work.html                301
+/online-therapy                   /for-women.html               301
+/personal-coach-online-coaching   /for-women.html               301
+/life-mentoring-coach-mentor      /the-work.html                301
+/couples-therapy                  /for-couples.html             301
+/nature-connection-nature-therapy /for-those-on-a-threshold.html 301
+/emotional-intelligence           /for-women.html               301
+/workshops                        /workshops.html               301
+/talk-to-someone                  /contact.html                 301
+/book-online-therapy              /booking.html                 301
+
+# Common WordPress paths — prevent 404s
+/wp-admin                         /                             301
+/wp-login.php                     /                             301
+/feed                             /                             301
+/feed/                            /                             301
